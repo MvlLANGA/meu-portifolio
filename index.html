@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Marcos Langa</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif; }
+    html { scroll-behavior:smooth; }
+
+    body { background:#31426b; color:#e2e8f0; }
+
+    nav {
+      position:fixed;
+      top:0;
+      width:100%;
+      background:#101b4b;
+      display:flex;
+      justify-content:center;
+      padding:15px;
+    }
+
+    nav a {
+      margin:0 15px;
+      color:#38bdf8;
+      text-decoration:none;
+      font-weight:bold;
+    }
+
+    header {
+      height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+
+    }
+
+    header img {
+       width: 250px;
+       height: 250px;
+       border-radius: 50%;
+       object-fit: cover;
+       display: block;
+       margin: 20px auto;
+    }
+
+    section {
+      padding:60px 20px;
+      max-width:900px;
+      margin:auto;
+    }
+
+    .skills span {
+      display:inline-block;
+      background:#1e293b;
+      padding:8px 12px;
+      margin:5px;
+      border-radius:8px;
+    }
+
+    footer {
+      text-align:center;
+      padding:20px;
+      background:#020617;
+    }
+
+    .btn {
+        display: inline-block;
+        margin: 10px 10px 0 0;
+        padding: 10px 20px;
+        background: #38bdf8;
+        color: #0f172a;
+        text-decoration: none;
+        border-radius: 8px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+.btn:hover {
+  background: #0ea5e9;
+}
+
+    
+  </style>
+</head>
+<body>
+    
+<nav>
+  <a href="#sobre">Sobre</a>
+  <a href="#formacao">Formação</a>
+  <a href="#habilidades">Habilidades</a>
+  <a href="#contato">Contato</a>
+</nav>
+
+<header>
+  <img src="vinicius.jpg" alt="Foto">
+  <h1>Marcos Langa</h1>
+  <p>Desenvolvedor Web em formação</p>
+</header>
+
+<section id="sobre">
+  <h2>Sobre Mim</h2>
+  <p>Sou estudante de tecnologia com interesse em desenvolvimento web, backend e Docker. Busco evoluir constantemente minhas habilidades e construir projetos reais.</p>
+</section>
+
+<section id="formacao">
+  <h2>Formação / Interesse</h2>
+  <p>Cursando Analise e desenvolvimento de sistemas e aplicações web.</p>
+  <p>Tecnologia em IA.</p>
+</section>
+
+<a href="#certificacoes">Certificações</a>
+<section id="certificacoes">
+  <h2>Certificações</h2>
+
+  <div class="certificado">
+    <h3>Curso de Docker</h3>
+    <p>Plataforma: Udemy</p>
+    <p>Ano: 2026</p>
+  </div>
+
+  <div class="certificado">
+    <h3>Desenvolvimento Web</h3>
+    <p>Plataforma: Alura</p>
+    <p>Ano: 2025</p>
+  </div>
+
+</section>
+
+<section id="habilidades">
+  <h2>Habilidades</h2>
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>Node.js</span>
+    <span>Docker</span>
+    <span>Python</span>
+    <span>Power BI</span>
+    <span>Metodo Scrun</span>
+    <span>Machine Learning</span>
+  </div>
+</section>
+
+<section id="contato">
+  <h2>Contato</h2>
+
+  <p>Email: langa.langa1984@gmail.com</p>
+
+  <a href="https://github.com/MVILANGA" target="_blank" class="btn">
+    GitHub
+  </a>
+
+  <a href="https://www.linkedin.com/in/SEU-USUARIO" target="_blank" class="btn">
+    LinkedIn
+  </a>
+</section>
+
+<footer>
+  <p>© 2026 Marcos Langa</p>
+</footer>
+
+</body>
+</html>
